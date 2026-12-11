@@ -1,0 +1,39 @@
+# Python e ambiente local
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Saidas de compilacao (recriadas pelos scripts)
+/build/
+/dist/
+/assets/manifest_build.json
+
+# Recordes e preferencias pessoais
+/dados/
+*.bak
+*.tmp
+*.log
+
+# Configuracoes locais e credenciais
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.codex/
+.agents/
+.aws/
+Thumbs.db
+.DS_Store
+/entrega/
+*.zip
+*.pem
+*.key
