@@ -70,8 +70,8 @@ O ambiente validado é **Windows com Python 3.12 e Pygame 2.6.1**.
 Clone o repositório e entre na pasta:
 
 ```powershell
-git clone https://github.com/diego08av/EngenhariaArcade.git
-cd EngenhariaArcade
+git clone https://github.com/diego08av/engenharia-arcade.git
+cd engenharia-arcade
 ```
 
 Crie o ambiente virtual, instale as dependências e execute:
