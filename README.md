@@ -1,203 +1,76 @@
 # Engenharia Arcade
+### Um menu. Três jogos. Uma jornada até a formatura.
 
-**Projeto acadêmico | Programação para Engenharia Mecânica | Universidade Federal de Sergipe (UFS)**
-
-O **Engenharia Arcade** é uma coletânea de jogos desenvolvida em **Python com Pygame**, reunindo mecânicas clássicas de arcade, recursos visuais em pixel art e desafios inspirados no universo da Engenharia Mecânica. O projeto inclui três minijogos, sistema de conquistas, estatísticas e armazenamento local do progresso.
+Uma coletânea em **Python e Pygame** que combina partidas rápidas, pixel art e uma campanha inspirada nos dez períodos de Engenharia Mecânica. Há recordes para superar, conquistas para desbloquear e progresso salvo no computador.
 
 ![Menu principal do Engenharia Arcade](assets/menu/menu_principal_v3.png)
 
-## Jogos e funcionalidades
+## Por onde começar?
 
-### Snake — Neon Circuit
+| Quer jogar… | Escolha | Desafio |
+| --- | --- | --- |
+| Uma partida de reflexo | Snake — Neon Circuit | Crescer sem bater, avançando por três fases |
+| Uma tentativa rápida de recorde | Minijogo de voo | Atravessar obstáculos e continuar no ar |
+| Uma corrida de sobrevivência | City Escape — Corrida | Pular obstáculos, enfrentar inimigos e chegar mais longe |
+| Uma aventura com progressão | City Escape — Campanha | Explorar dez períodos, resolver mecanismos e alcançar a formatura |
 
-Controle a cobra, colete alimentos e evite colisões com paredes, obstáculos e o próprio corpo. O jogo apresenta três fases com objetivos acumulados de **10, 25 e 45 pontos**, dificuldade crescente, movimento interpolado e nove skins.
+## City Escape: sobreviver ou explorar?
 
-**Controles:** setas ou `WASD` para mover; `Esc`, `P` ou espaço para pausar. A tecla `F3` exibe o indicador de FPS.
+![City Escape durante uma corrida na cidade](docs/images/city-corrida.png)
+*Corrida: deslocamento automático, obstáculos e inimigos. O tempo de reação faz diferença.*
 
-### Flappy Bird
+Na **Corrida**, o cenário avança e a dificuldade aumenta. Pule para evitar obstáculos ou aterrissar sobre inimigos; observe também as ameaças aéreas.
 
-Atravesse as aberturas entre os canos para acumular pontos e superar recordes. Há **dois mapas**, moedas e uma loja de personagens. A dificuldade aumenta progressivamente durante a partida.
+Na **Campanha**, você controla a exploração nos dois sentidos. Cada período possui moedas, engrenagens, mecanismos e checkpoints. O décimo período termina com um chefe de três etapas e a conquista **Formado**.
 
-**Controles:** espaço ou clique para voar; `Esc` ou `P` para pausar. Na seleção de mapas, use o mouse ou as setas e `Enter`.
+![Primeiro período da campanha de City Escape](docs/images/periodo-01.png)
+*Campanha: exploração, itens e mecanismos em fases com objetivos próprios. Capturas de versões do projeto; detalhes visuais podem variar.*
 
-### City Escape
+### Um primeiro desafio
 
-City Escape oferece **dois tipos principais de jogo**, selecionados em seu menu:
+Abra **City Escape → Campanha**, explore o primeiro período e procure as engrenagens. Use **E** perto dos mecanismos e observe como eles abrem o caminho. Se precisar tentar novamente, **R** retoma o checkpoint. Depois, volte ao menu para consultar as conquistas.
 
-| Tipo de jogo | Objetivo e funcionamento |
+## Snake: de dez a quarenta e cinco
+
+Comece coletando alimentos e evite paredes, obstáculos e o próprio corpo. Os objetivos acumulados das três fases são **10, 25 e 45 pontos**. O jogo inclui nove skins e movimento interpolado.
+
+A coletânea reúne **30 conquistas**, estatísticas, recordes e preferências salvos localmente. As partidas funcionam sem serviços online.
+
+## Controles essenciais
+
+| Jogo ou tela | Controles |
 | --- | --- |
-| **Corrida** | Sobreviver em uma pista com deslocamento automático e dificuldade progressiva. O jogador enfrenta obstáculos, inimigos terrestres, aeronaves e chefes. |
-| **Campanha — 10 Períodos** | Explorar dez fases com temática de Engenharia Mecânica, resolver puzzles e liberar as saídas até concluir o décimo período. |
+| Menu | Mouse; A para conquistas, S para estatísticas, C para créditos |
+| Snake | Setas ou WASD; Esc, P ou espaço para pausar |
+| Minijogo de voo | Espaço ou clique para voar; Esc ou P para pausar |
+| City — Corrida | Espaço, W ou seta para cima para pular |
+| City — Campanha | A/D ou setas; Shift para correr; espaço para pular; E para interagir; R para checkpoint |
+| Áudio | M para ativar ou desativar |
 
-**Na Corrida**, o personagem elimina inimigos ao aterrissar sobre eles. As aeronaves podem ser evitadas permanecendo no chão. Use espaço, `W` ou seta para cima para pular.
+## Jogar no Windows
 
-**Na Campanha**, o movimento é livre nos dois sentidos. Cada período possui **30 moedas e três engrenagens**, mecanismos interativos e checkpoints. Os itens reaparecem ao entrar ou reiniciar a fase, inclusive pelo checkpoint, enquanto o histórico de coleção permanece salvo. As fases começam com uma contagem regressiva **3 → 2 → 1**. O décimo período termina com um chefe de três etapas e a conquista **Formado**.
-
-**Controles da Campanha:** setas ou `A`/`D` para mover; `Shift` para correr; espaço, `W` ou seta para cima para pular; `E` para interagir; `R` para retomar o checkpoint. No terminal, esquerda/direita selecionam o slot, cima/baixo alteram o comando, `Tab` ajusta a espera e `Enter` executa o programa. Use `Esc` ou `P` para pausar.
-
-A aventura arcade anterior permanece disponível pelo mapa da campanha.
-
-### Recursos compartilhados
-
-- **30 conquistas**, consulta de estatísticas e notificações de novo recorde.
-- Recordes, preferências e desbloqueios salvos localmente.
-- Recursos gráficos em pixel art e efeitos sonoros.
-- Menus de seleção, pausa, reinício e retorno.
-- Funcionamento local, sem serviços online durante a partida.
-
-## Tecnologias
-
-- **Python 3.12** — linguagem utilizada no desenvolvimento e ambiente validado.
-- **Pygame 2.6.1** — interface, eventos, renderização e áudio.
-- **unittest** — testes automatizados.
-- **Ruff** — análise estática e verificação de formatação.
-- **PyInstaller** — geração do executável para Windows.
-
-Para executar o jogo, basta instalar as dependências de requirements.txt. Ruff e PyInstaller são ferramentas de desenvolvimento; unittest integra a biblioteca padrão do Python.
-
-## Instalação e execução
-
-### Requisitos
-
-- Python 3.12 instalado.
-- Ambiente com suporte a interface gráfica e áudio.
-- Dependências especificadas em `requirements.txt`.
-
-O ambiente validado é **Windows com Python 3.12 e Pygame 2.6.1**.
-
-### Windows (PowerShell)
-
-Clone o repositório e entre na pasta:
+Requer **Python 3.12** e suporte gráfico e de áudio:
 
 ```powershell
 git clone https://github.com/diego08av/engenharia-arcade.git
 cd engenharia-arcade
-```
-
-Crie o ambiente virtual, instale as dependências e execute:
-
-```powershell
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe main.py
 ```
 
-Não é necessário ativar o ambiente virtual nem modificar a política de execução do PowerShell.
+O projeto utiliza **Pygame 2.6.1**. O executável Windows pode ser distribuído separadamente; ele não acompanha o código-fonte.
 
-**Instalação por ZIP:** extraia o arquivo, abra um terminal na pasta `EngenhariaArcade` e execute os comandos a partir da criação do ambiente virtual.
+## Como o projeto se organiza
 
-### Linux e macOS
+`main.py` cuida da inicialização e do menu; `games/` reúne os jogos e os sistemas compartilhados; `assets/` contém imagens e sons.
 
-Em um ambiente com Python 3.12 e suporte gráfico/áudio:
+O [guia técnico](GUIA-TECNICO.md) detalha os modos, controles completos, salvamento, instalação em outros sistemas, testes e geração do executável.
 
-```bash
-python3.12 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python main.py
-```
+## Uma criação em equipe
 
-> Os comandos acima são uma orientação de instalação. A interface e o áudio não foram validados nesses sistemas nesta revisão.
+Projeto da disciplina **Programação para Engenharia Mecânica**, da **Universidade Federal de Sergipe (UFS)**, com orientação do **Prof. Dr. Wilson Luciano de Souza**.
 
-## Navegação e configurações
+**Desenvolvedores:** Diego Araujo Vasconcelos · Luan Felipe Santos Andrade · Mariah Sampaio Moraes.
 
-| Tela ou recurso | Controles |
-| --- | --- |
-| Menu principal | Mouse; `1` Flappy Bird, `2` Snake, `3` City Escape |
-| Conquistas, estatísticas e créditos | `A`, `S` e `C` no menu; `Esc` para voltar |
-| Lista de conquistas | Setas, roda do mouse, `PageUp`/`PageDown`, `Home`/`End` ou barra de rolagem |
-| Áudio | `M` para ativar ou desativar |
-
-Os controles e objetivos de cada minijogo estão reunidos na seção **Jogos e funcionalidades**.
-
-## Estrutura do projeto
-
-```text
-EngenhariaArcade/
-├── assets/                  # Imagens, sons e outros recursos gráficos
-├── games/                   # Implementação dos jogos e sistemas compartilhados
-├── tests/                   # Testes automatizados
-├── main.py                  # Inicialização, menu e navegação
-├── requirements.txt         # Dependências para executar o jogo
-├── requirements-dev.txt     # Ferramentas de desenvolvimento
-├── pyproject.toml           # Configuração de ferramentas de qualidade
-├── build_release.py         # Rotina de compilação e verificação
-├── build.ps1                # Atalho de compilação no Windows
-├── EngenhariaArcade.spec    # Configuração do PyInstaller
-├── .gitignore               # Arquivos excluídos do versionamento
-└── README.md                # Documentação do projeto
-```
-
-### Organização do código
-
-Os jogos são implementados em módulos específicos dentro de `games/`:
-
-- **Snake:** `snake.py`, `snake_visual.py` e `snake_skins.py`.
-- **Flappy Bird:** `flappy.py` e `flappy_model.py`.
-- **City Escape:** `city_escape.py`, `city_model.py`, `city_visual.py` e módulos `campaign*`.
-
-A aplicação também utiliza serviços compartilhados para áudio, conquistas, estatísticas e notificações. A lógica de simulação emprega delta time ou passos fixos, conforme o modo, e o sistema gráfico reutiliza imagens e escalas em cache.
-
-## Progresso e dados locais
-
-O progresso é armazenado localmente. Os locais utilizados incluem:
-
-- **Execução pelo código-fonte:** pasta `dados/` na raiz do projeto para os dados dos minijogos.
-- **Conquistas e estatísticas no Windows:** `%LOCALAPPDATA%\EngenhariaArcade\dados\conquistas.json`.
-- **Versão executável no Windows:** `%LOCALAPPDATA%\EngenhariaArcade\dados\`.
-
-Dados pessoais de execução, ambientes virtuais, caches e arquivos de compilação não fazem parte do código-fonte versionado.
-
-## Executável para Windows
-
-A versão compilada permite executar o jogo sem instalar Python ou configurar dependências separadamente. Quando disponibilizada, basta abrir `EngenhariaArcade.exe`.
-
-Para gerar o executável a partir do código-fonte no Windows, instale as ferramentas de desenvolvimento e execute a rotina de build:
-
-```powershell
-.\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
-.\.venv\Scripts\python.exe build_release.py
-```
-
-Também é possível utilizar `.\build.ps1` no PowerShell. A rotina executa testes, gera um manifesto SHA-256, compila com PyInstaller e verifica o executável. Os artefatos são criados em `dist/`.
-
-O executável não está incluído no repositório de código-fonte e pode ser distribuído separadamente.
-
-## Testes e qualidade do código
-
-Para instalar as ferramentas de desenvolvimento:
-
-```powershell
-python -m pip install -r requirements-dev.txt
-```
-
-Para executar os testes e as verificações:
-
-```powershell
-python -m unittest discover -s tests -v
-python -m ruff check games main.py build_release.py
-python -m ruff format --check games main.py build_release.py
-```
-
-Os testes abrangem aspectos como colisões, movimentação, puzzles, navegação, áudio, recursos, conquistas e salvamento. Eles complementam, mas não substituem, a verificação manual da experiência de jogo.
-
-## Contexto acadêmico e equipe
-
-| Informação | Identificação |
-| --- | --- |
-| Instituição | Universidade Federal de Sergipe (UFS) |
-| Curso | Engenharia Mecânica |
-| Disciplina | Programação para Engenharia Mecânica |
-| Professor | Prof. Dr. Wilson Luciano de Souza |
-
-**Desenvolvedores:**
-
-- Diego Araujo Vasconcelos
-- Luan Felipe Santos Andrade
-- Mariah Sampaio Moraes
-## Licenças e atribuições
-
-O projeto não apresenta uma licença geral identificada no pacote analisado. Portanto, sua disponibilidade pública não deve ser interpretada como concessão automática de permissão para reutilização, modificação ou redistribuição.
-
-Alguns recursos visuais foram produzidos com ferramentas de geração de imagens e referências utilizadas durante o desenvolvimento. Os efeitos sonoros locais utilizam síntese de tons. Referências a personagens, marcas e obras de terceiros permanecem vinculadas aos respectivos titulares; não há declaração de afiliação oficial.
-
-As dependências e ferramentas utilizadas possuem licenças próprias, independentes da licença do projeto.
+Consulte as atribuições e condições dos recursos no [guia técnico](GUIA-TECNICO.md#licenças-e-atribuições). O projeto não declara uma licença geral de reutilização.
